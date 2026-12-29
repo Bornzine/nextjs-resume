@@ -4,7 +4,7 @@ A responsive, single-page resume website built with Next.js and Tailwind CSS. De
 
 ## About the Project
 
-This project is a personal resume page that displays my background as a Business Analytics & Information Systems student at USF. It features a structured layout with sections for education, skills, and contact information, all styled using utility-first CSS with Tailwind.
+This project is a personal resume page that displays my background as a Business Analytics & Information Systems graduate from USF. It features a structured layout with sections for education, skills, and contact information, all styled using utility-first CSS with Tailwind.
 
 ## Technologies Used
 
@@ -54,4 +54,4 @@ Building this project gave me hands-on experience with modern web development to
 
 **Jasper Turner**  
 USF Muma College of Business — Business Analytics & Information Systems  
-[jgt3@usf.edu](mailto:jgt3@usf.edu) · [GitHub](https://github.com/Bornzine)
+[jtfour2004@gmail.com](mailto:jtfour2004@gmail.com) · [GitHub](https://github.com/Bornzine)
