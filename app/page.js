@@ -12,8 +12,8 @@
     location: "Tampa, FL",
   },
   education: [
-    { degree: "B.S., Business Analytics & Information Systems", school: "University of South Florida - Muma College of Business", period: "2025 - Dec 2026", details: "Graduated December 2026" },
-    { degree: "A.A., Business", school: "State College of Florida", period: "2023 - 2024", details: "Completed" },
+    { degree: "B.S., Business Analytics & Information Systems", school: "University of South Florida - Muma College of Business", period: "2025 - Dec 2026" },
+    { degree: "A.A., Business", school: "State College of Florida", period: "2023 - 2024" },
   ],
   experience: [
     {
@@ -70,7 +70,7 @@ export default function ResumePage() {
                 <div>
                   <p style={{fontSize:"0.88rem", fontWeight:"700", color:"#1a1a1a", margin:"0 0 2px"}}>{edu.degree}</p>
                   <p style={{fontSize:"0.85rem", color:"#006747", fontWeight:"600", margin:"0 0 2px"}}>{edu.school}</p>
-                  <p style={{fontSize:"0.75rem", color:"#777", margin:0}}>{edu.period} - {edu.details}</p>
+                  <p style={{fontSize:"0.75rem", color:"#777", margin:0}}>{edu.period}</p>
                 </div>
               </div>
             ))}
